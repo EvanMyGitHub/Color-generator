@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Sinesentro ang mismong CARD sa gitna ng buong screen */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(241, 245, 249); 
+  transition: background-color 0.4s ease;
+  padding: 20px;
+}
+
+/* ANG APPARATUS CARD (Dito natin nilimitahan ang lapad para HINDI MAHABÀ) */
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  
+  /* Heto ang sikreto para maging patayo at compact ang design */
+  display: flex;
+  flex-direction: column; 
+  align-items: center;     /* Lahat ng laman, sapilitang nasa GITNA */
+  
+  width: 100%;
+  max-width: 350px;        /* Nilimitahan sa 350px lang ang maximum na lapad */
+}
+
+h1 {
+  font-size: 22px;
+  color: #1e293b;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* RGB Code Display Box (Naka-center din) */
+#colorCode {
+  width: 100%;             /* Sasakupin lang ang lapad ng 350px card */
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 26px;
+  color: #0f172a;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  text-align: center;      /* Gitna ang text */
+}
+
+/* Row wrapper para sa tatlong kulay (Red, Green, Blue) */
+.rgb-info {
+  width: 100%;
+  display: flex;
+  gap: 10px;               /* May pagitan ang bawat maliit na box */
+  margin-bottom: 20px;
+}
+
+p {
+  flex: 1;                 /* Pantay ang hati ng tatlong kahon */
+  font-size: 12px;
+  font-weight: bold;
+  padding: 10px 5px;
+  border-radius: 8px;
+  text-align: center;      /* Gitna ang mga numero */
+  color: white;
+}
+
+/* Mga Kulay ng RGB Badges */
+#red { background-color: #ef4444; }
+#green { background-color: #22c55e; }
+#blue { background-color: #3b82f6; }
+
+/* ANG BUTTON (Kontrolado na ang haba, sapat lang sa card) */
+#colorBtn {
+  width: 100%;             /* Swak na swak lang sa 350px na card */
+  border: none;
+  background: #0f172a;
+  color: white;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#colorBtn:hover {
+  background: #1e293b;
+  transform: translateY(-2px);
+}
